@@ -2,15 +2,18 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <script src="script_suma.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario suma AJAX</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <script src="js/funciones.js" defer></script>
 </head>
-
 <body>
-    <input id="num1" name="num1">
-    <input id="num2" name="num2">
-    <button onclick="sumaPOST();">Sumar</button>
+    <form onsubmit="return sumar();">
+        <input id="num1" name="num1">
+        <input id="num2" name="num2">
+        <button type="submit">Sumar</button>
+    </form>
     
-    <section id="resultado"></section>
-
+    <section id="resul" class="resultado"></section>
 </body>
 </html>
